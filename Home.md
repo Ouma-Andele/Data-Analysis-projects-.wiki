@@ -1,57 +1,55 @@
-📘 Data Analysis & BI Projects — Wiki Home
+# 📊 Data Science & Analytics Portfolio — Documentation Wiki
 
-Welcome to the documentation hub for my Data Science, Statistics, and Business Intelligence projects.
-This Wiki provides clear, organized documentation across multiple tools and platforms, including:
+Welcome to the documentation hub for my **Data Science, Statistics, and Business Intelligence portfolio**.  
+This Wiki provides detailed descriptions of each project, the tools used, and the logic behind every analysis and automation workflow.
 
-R
+This documentation covers projects completed using:  
+**R • Python • Excel • SPSS • PSPP • STATA • Tableau • Power BI • n8n automation**
 
-Python
+---
 
-Excel Dashboards
+## 📂 Project Categories
 
-SPSS
+### 🔹 [R Projects](R-Projects)
+Data cleaning, EDA, visualization, and statistical modeling.
 
-PSPP
+### 🔹 [Python Projects](Python-Projects)
+Data analysis, automation, modeling, and Jupyter workflows.
 
-STATA
+### 🔹 [Excel Dashboards](Excel-Dashboards)
+Reports, dashboards, PivotTables, and Excel-based analytics.
 
-Tableau
+### 🔹 [SPSS Projects](SPSS-Projects)
+Statistical testing, descriptive summaries, and inference.
 
-Power BI
+### 🔹 [PSPP Projects](PSPP-Projects)
+Open-source SPSS alternative workflows and demographic analysis.
 
-n8n Automation Workflows
+### 🔹 [Tableau Dashboards](Tableau-Dashboards)
+Interactive visual analytics and storytelling dashboards.
 
-Use this Wiki to explore project summaries, workflows, methods, tools used, and insights.
+### 🔹 [Power BI Dashboards](PowerBI-Dashboards)
+KPI dashboards, modeling, DAX measures, and BI reporting.
 
-📂 Documentation Sections
-🔹 R Projects Documentation
+### 🔹 [n8n Workflows](N8N-Projects)
+Automation, RAG bots, and logic-based flow design.
 
-Methods, analysis steps, scripts, data cleaning logic, visualizations, and outputs.
+---
 
-🔹 Python Projects Documentation
+## 📘 How to Use This Wiki
+- Use the **left sidebar** for navigation  
+- Each page contains:
+  - Project descriptions  
+  - Technical details  
+  - Tools used  
+  - Reports/dashboards  
+  - Workflow diagrams (where applicable)
 
-Jupyter notebooks, automation scripts, analysis workflows, and ML models.
+---
 
-🔹 Excel Dashboards
+## 📧 Contact
+If you’d like to collaborate or discuss any of these projects:
 
-Dashboard design, KPI logic, PivotTables, charts, and Excel formulas.
-
-🔹 SPSS & PSPP
-
-Descriptive statistics, hypothesis tests, crosstabs, syntax files, and outputs.
-
-🔹 Tableau Dashboards
-
-Interactive dashboards, calculated fields, and visualization logic.
-
-🔹 Power BI Documentation
-
-Data modeling, DAX measures, dashboards, KPIs, and business insights.
-
-🔹 n8n Automation Workflows
-
-Workflow diagrams, node functions, automation logic, and examples.
-
-📧 Contact
-
-📩 [earnestouma1@gmail.com](mailto:earnestouma1@gmail.com)
+📩 **Email:** earnestouma1@gmail.com  
+🔗 **LinkedIn:** https://linkedin.com/in/earnest-ouma-andele  
+🐙 **GitHub:** https://github.com/ouma-andele
